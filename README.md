@@ -1,25 +1,79 @@
+<div align="center">
+
+<img src="fastlane/metadata/android/en-US/images/icon.png" alt="Thiravo Logo" width="110" />
+
 # Thiravo
 
-A minimalist, 100% offline local video player for Android built with Kotlin, Jetpack Compose, AndroidX Media3, and NextLib FFmpeg—designed for pure `#000000` OLED dark screens with zero trackers or visual clutter.
+**A minimalist, pure-black OLED offline video player for Android.**
+
+[![License](https://img.shields.io/badge/License-Apache_2.0-black.svg?style=flat-square)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/idrisehan/Thiravo?color=black&style=flat-square)](https://github.com/idrisehan/Thiravo/releases)
+[![Platform](https://img.shields.io/badge/Platform-Android_8.0%2B-black.svg?style=flat-square)](https://github.com/idrisehan/Thiravo/releases)
+
+</div>
+
+---
+
+## Overview
+
+**Thiravo** is an ad-free, open-source local video player designed for distraction-free playback on AMOLED/OLED screens. Built with **Kotlin**, **Jetpack Compose**, **AndroidX Media3**, and **NextLib FFmpeg**, it plays virtually any video container, audio codec, or subtitle track without bloat, telemetry, or internet permissions.
+
+---
 
 ## Features
 
-- **Pure OLED Monochrome UI:** `#000000` background, `#121212` grouped surfaces, borderless controls, and compact floating drawers that keep the video visible.
-- **Universal Codec & Subtitle Support:** Hardware and FFmpeg software decoding for MKV, MP4, HEVC (10-bit), AV1, VP9, Dolby Vision, AC3, E-AC3, DTS, TrueHD, FLAC, and embedded or external `.srt`, `.ass`/`.ssa`, and `.vtt` subtitles.
-- **Smart Orientation & Gestures:** Automatic landscape/portrait video matching, vertical brightness (persisted per player) and volume swipes, horizontal seek scrubbing, double-tap skip, long-press speed boost, and pinch-to-zoom with 2D pan.
-- **Audio & Subtitle Controls:** Live track switching, external subtitle picker, millisecond sync offset (`-500ms` / `+500ms`), customizable subtitle scale/position/backing, and up to 200% dialogue volume boost.
-- **Playback Utilities:** Variable playback speed (`0.25x`–`3.0x`), frame-by-frame stepping, A-B loop, sleep timer, background audio playback, and Picture-in-Picture (PiP).
-- **Privacy First:** Zero internet permissions, zero analytics, and zero ads.
+* **Pure-Black OLED Interface:** True `#000000` monochrome dark theme engineered to eliminate glare and save battery on OLED displays.
+* **Universal Codec Support:** Powered by AndroidX Media3 and FFmpeg software decoders to handle MKV, MP4, WebM, AVI, MOV, FLV, and uncommon audio streams (AC3, E-AC3, DTS, FLAC, TrueHD).
+* **Complete Subtitle Engine:** Supports embedded and external `.srt`, `.ass`/`.ssa`, `.vtt`, and `.sub` tracks with customizable timing sync, font size, and styling.
+* **Gesture Playback Controls:** Smooth vertical swipes for brightness and volume, horizontal swipes for frame-accurate seeking, double-tap seek, and long-press speed boost.
+* **Audio & Aspect Ratio Tools:** Multi-track audio switcher, playback speed control (`0.25x` – `3.0x`), Picture-in-Picture (PiP), background audio playback, and Fit / Fill / Zoom / Original scaling modes.
+* **100% Offline & Private:** Zero ads, zero analytics, and zero network requests—your media stays strictly on your device.
+
+---
 
 ## Screenshots
 
-| Home Library | Video Player | Settings |
-| :---: | :---: | :---: |
-| <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png" width="240" /> | <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2.png" width="240" /> | <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/3.png" width="240" /> |
+<p align="center">
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png" width="23%" alt="Library View" />
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2.png" width="23%" alt="Video Player" />
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/3.png" width="23%" alt="Track & Subtitle Selector" />
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/4.png" width="23%" alt="Settings" />
+</p>
+
+---
+
+## Download & Installation
+
+### GitHub Releases (Direct APK)
+Download the latest release APK (v1.0.0) directly from the [**Releases**](https://github.com/idrisehan/Thiravo/releases/latest) page.
+
+### F-Droid
+Official F-Droid inclusion is currently in review ([`rfp#5007`](https://gitlab.com/fdroid/rfp/-/work_items/5007)).
+
+---
+
+## Tech Stack
+
+* **Language:** Kotlin
+* **UI Toolkit:** Jetpack Compose (Material 3 monochrome theme)
+* **Media Engine:** AndroidX Media3 (`ExoPlayer`) + NextLib FFmpeg extensions
+* **Architecture:** Clean single-activity MVVM with hardware + software fallback decoding
+
+---
 
 ## Building from Source
 
 ```bash
-git clone [https://github.com/YOUR_USERNAME/Thiravo.git](https://github.com/YOUR_USERNAME/Thiravo.git)
+git clone [https://github.com/idrisehan/Thiravo.git](https://github.com/idrisehan/Thiravo.git)
 cd Thiravo
 ./gradlew assembleRelease
+```
+
+The compiled universal release APK will be generated at:
+`app/build/outputs/apk/release/app-release.apk`
+
+---
+
+## License
+
+Thiravo is free and open-source software licensed under the **Apache License 2.0**. See the [LICENSE](LICENSE) file for details.

@@ -1,10 +1,10 @@
-Thiravo is a minimalist, 100% offline local video player designed for pure OLED dark screens.
+Thiravo is an ad-free, open-source local video player crafted for distraction-free playback on AMOLED/OLED screens. Built with Kotlin, Jetpack Compose, AndroidX Media3, and NextLib FFmpeg, it plays virtually any video container, audio codec, or subtitle track without bloat, telemetry, or internet permissions.
 
-Features:
-* Pure #000000 OLED dark interface with zero visual clutter or trackers
-* Hardware and FFmpeg software decoding for MKV, MP4, HEVC, AV1, AC3, E-AC3, DTS, TrueHD, and ASS/SSA subtitles
-* Automatic landscape and portrait orientation matching
-* Multi-touch gestures: vertical brightness and volume swipes, horizontal seek scrubbing, double-tap skip, long-press speed boost, and pinch-to-zoom with 2D pan
-* Audio and subtitle track selector with external subtitle loading (.srt, .ass, .vtt), millisecond sync offset, and up to 200% dialogue volume boost
-* Playback tools: variable speed, frame-by-frame stepping, A-B loop, sleep timer, background audio play, and Picture-in-Picture (PiP)
-* Folder-level library organization with customizable folder visibility and watch-progress resume
+Key Features:
+• Pure-Black OLED Interface: True #000000 monochrome dark theme engineered to eliminate visual clutter and save battery on OLED displays.
+• Universal Codec Support: Powered by AndroidX Media3 and FFmpeg software decoders to handle MKV, MP4, WebM, AVI, MOV, FLV, HEVC, AV1, and uncommon audio streams (AC3, E-AC3, DTS, FLAC, TrueHD).
+• Complete Subtitle Engine: Supports embedded and external .srt, .ass/.ssa, .vtt, and .sub tracks with millisecond timing sync, font size, and styling controls.
+• Multi-Touch Gesture Controls: Smooth vertical swipes for brightness and volume, horizontal swipes for frame-accurate seeking, double-tap seek, and long-press playback speed boost.
+• Audio & Playback Tools: Multi-track audio switcher, variable playback speed (0.25x - 3.0x), frame-by-frame stepping, A-B loop, sleep timer, Picture-in-Picture (PiP), background audio playback, and Fit / Fill / Zoom / Original scaling modes.
+• Folder-Level Library Organization: Browse videos cleanly by folder with customizable folder visibility and automatic watch-progress resume.
+• Offline & Private: No ads, no analytics, and no internet permissions—your media library stays strictly on your device.
