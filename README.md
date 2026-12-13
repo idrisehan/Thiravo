@@ -6,7 +6,7 @@
 
 **A minimalist, pure-black OLED offline video player for Android.**
 
-[![License](https://img.shields.io/badge/License-Apache_2.0-black.svg?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/badge/License-GPL_3.0-black.svg?style=flat-square)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/idrisehan/Thiravo?color=black&style=flat-square)](https://github.com/idrisehan/Thiravo/releases)
 [![Platform](https://img.shields.io/badge/Platform-Android_8.0%2B-black.svg?style=flat-square)](https://github.com/idrisehan/Thiravo/releases)
 
@@ -22,12 +22,12 @@
 
 ## Features
 
-* **Pure-Black OLED Interface:** True `#000000` monochrome dark theme engineered to eliminate glare and save battery on OLED displays.
-* **Universal Codec Support:** Powered by AndroidX Media3 and FFmpeg software decoders to handle MKV, MP4, WebM, AVI, MOV, FLV, and uncommon audio streams (AC3, E-AC3, DTS, FLAC, TrueHD).
-* **Complete Subtitle Engine:** Supports embedded and external `.srt`, `.ass`/`.ssa`, `.vtt`, and `.sub` tracks with customizable timing sync, font size, and styling.
-* **Gesture Playback Controls:** Smooth vertical swipes for brightness and volume, horizontal swipes for frame-accurate seeking, double-tap seek, and long-press speed boost.
-* **Audio & Aspect Ratio Tools:** Multi-track audio switcher, playback speed control (`0.25x` – `3.0x`), Picture-in-Picture (PiP), background audio playback, and Fit / Fill / Zoom / Original scaling modes.
-* **100% Offline & Private:** Zero ads, zero analytics, and zero network requests—your media stays strictly on your device.
+- **Pure-Black OLED Interface:** True `#000000` monochrome dark theme engineered to minimize glare and conserve battery on OLED displays.
+- **Universal Codec Support:** Powered by AndroidX Media3 and FFmpeg software decoders to handle MKV, MP4, WebM, AVI, MOV, FLV, and uncommon audio streams (AC3, E-AC3, DTS, FLAC, TrueHD).
+- **Complete Subtitle Engine:** Supports embedded and external `.srt`, `.ass`/`.ssa`, `.vtt`, and `.sub` tracks with customizable timing sync, font size, and styling.
+- **Gesture Playback Controls:** Smooth vertical swipes for brightness and volume, horizontal swipes for frame-accurate seeking, double-tap seek, and long-press speed boost.
+- **Audio & Aspect Ratio Tools:** Multi-track audio switcher, playback speed control (`0.25x` – `3.0x`), Picture-in-Picture (PiP), background audio playback, and Fit / Fill / Zoom / Original scaling modes.
+- **Offline & Private:** Zero ads, zero analytics, and zero network requests—your media stays strictly on your device.
 
 ---
 
@@ -54,20 +54,18 @@ Official F-Droid inclusion is currently in review ([`rfp#5007`](https://gitlab.c
 
 ## Tech Stack
 
-* **Language:** Kotlin
-* **UI Toolkit:** Jetpack Compose (Material 3 monochrome theme)
-* **Media Engine:** AndroidX Media3 (`ExoPlayer`) + NextLib FFmpeg extensions
-* **Architecture:** Clean single-activity MVVM with hardware + software fallback decoding
+- **Language:** Kotlin
+- **UI Toolkit:** Jetpack Compose (Material 3 monochrome theme)
+- **Media Engine:** AndroidX Media3 (`ExoPlayer`) + NextLib FFmpeg extensions
+- **Architecture:** Clean single-activity MVVM with hardware + software fallback decoding
 
 ---
 
 ## Building from Source
 
-```bash
-git clone [https://github.com/idrisehan/Thiravo.git](https://github.com/idrisehan/Thiravo.git)
-cd Thiravo
-./gradlew assembleRelease
-```
+    git clone https://github.com/idrisehan/Thiravo.git
+    cd Thiravo
+    ./gradlew assembleRelease
 
 The compiled universal release APK will be generated at:
 `app/build/outputs/apk/release/app-release.apk`
@@ -76,4 +74,4 @@ The compiled universal release APK will be generated at:
 
 ## License
 
-Thiravo is free and open-source software licensed under the **Apache License 2.0**. See the [LICENSE](LICENSE) file for details.
+Thiravo is free and open-source software licensed under the **GNU General Public License v3.0 (GPL-3.0)**. See the [LICENSE](LICENSE) file for details.
