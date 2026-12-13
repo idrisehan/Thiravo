@@ -45,7 +45,7 @@
 ## Download & Installation
 
 ### GitHub Releases (Direct APK)
-Download the latest universal APK (`~27 MB`, supporting both `arm64-v8a` and `armeabi-v7a`) from the [**Releases**](https://github.com/idrisehan/Thiravo/releases/latest) page.
+Download the latest release APK (v1.0.0) directly from the [**Releases**](https://github.com/idrisehan/Thiravo/releases/latest) page.
 
 ### F-Droid
 Official F-Droid inclusion is currently in review ([`rfp#5007`](https://gitlab.com/fdroid/rfp/-/work_items/5007)).
