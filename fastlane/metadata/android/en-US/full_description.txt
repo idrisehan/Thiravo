@@ -1,0 +1,10 @@
+Thiravo is a minimalist, 100% offline local video player designed for pure OLED dark screens.
+
+Features:
+* Pure #000000 OLED dark interface with zero visual clutter or trackers
+* Hardware and FFmpeg software decoding for MKV, MP4, HEVC, AV1, AC3, E-AC3, DTS, TrueHD, and ASS/SSA subtitles
+* Automatic landscape and portrait orientation matching
+* Multi-touch gestures: vertical brightness and volume swipes, horizontal seek scrubbing, double-tap skip, long-press speed boost, and pinch-to-zoom with 2D pan
+* Audio and subtitle track selector with external subtitle loading (.srt, .ass, .vtt), millisecond sync offset, and up to 200% dialogue volume boost
+* Playback tools: variable speed, frame-by-frame stepping, A-B loop, sleep timer, background audio play, and Picture-in-Picture (PiP)
+* Folder-level library organization with customizable folder visibility and watch-progress resume
